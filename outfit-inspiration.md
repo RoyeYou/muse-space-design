@@ -15,3 +15,5 @@ Five outfit looks every morning (08:30), curated from Instagram creators I follo
 - No American vintage / western / amekaji, no Japanese vintage, no waterproof-tech / gorpcore; Japanese layering stays
 - Source accounts managed in-page (pause/resume); saved posts mirrored to a private Instagram collection
 - Daily picks never repeat previously shown posts
+
+<img src="screenshots/outfit-inspiration.png" width="300">

@@ -30,7 +30,7 @@ Design notes for my personal [Muse](https://muse.ai) spaces — a set of small d
 |---|---|---|---|
 | <img src="screenshots/daily-cold-knowledge.png" width="220"> | <img src="screenshots/ai-practice-daily.png" width="220"> | <img src="screenshots/github-trending.png" width="220"> | <img src="screenshots/trend-briefing.png" width="220"> |
 
-穿搭灵感库截图待补（今日首图封面修复后更新）。
+<img src="screenshots/outfit-inspiration.png" width="220"> 穿搭灵感库 · <img src="screenshots/muse-x-spongebob.png" width="220"> Muse × 海绵宝宝（[prompt](avatar-spongebob.md)）
 
 ## Design principles learned along the way
 
