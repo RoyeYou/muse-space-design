@@ -24,6 +24,14 @@ Design notes for my personal [Muse](https://muse.ai) spaces — a set of small d
 | [趋势简报 Trend Briefing](trend-briefing.md) | 8 exploding search keywords a week | Warm beige + electric blue poster |
 | [回国岗位扫描 China Job Scan](china-job-scan.md) | Daily job scan for returning to China | Editorial, data-dense |
 
+## Screenshots
+
+| 每日冷知识 | AI 实践日报 | GitHub 热榜 | 趋势简报 |
+|---|---|---|---|
+| <img src="screenshots/daily-cold-knowledge.png" width="220"> | <img src="screenshots/ai-practice-daily.png" width="220"> | <img src="screenshots/github-trending.png" width="220"> | <img src="screenshots/trend-briefing.png" width="220"> |
+
+穿搭灵感库截图待补（今日首图封面修复后更新）。
+
 ## Design principles learned along the way
 
 1. Anchor to real reference sites/screenshots, never invent themed decoration (film grain, collage lookbooks were rejected on sight).

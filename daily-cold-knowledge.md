@@ -14,3 +14,5 @@ Three surprising, sourced facts every morning (~08:15 Europe/Luxembourg), each i
 
 - Daily generation with source verification: a fact is only published if the cited source directly supports the claim
 - Favourites, one-click copy, search + category filters, full archive
+
+<img src="screenshots/daily-cold-knowledge.png" width="300">

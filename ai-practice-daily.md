@@ -13,3 +13,5 @@ One actionable AI-engineering practice a day for an SDE/BIE workflow (practice f
 
 - Daily practice: why it helps, copyable steps/template, a 15-minute "try it today", real source links; rotating categories, no repeated topics; mark-done + save
 - GitHub Trending page: today's Top 10 with Chinese one-liners, language, total stars, stars today; daily snapshot archive by date; auto-refresh when snapshot is stale
+
+<img src="screenshots/ai-practice-daily.png" width="300">

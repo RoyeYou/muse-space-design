@@ -12,3 +12,5 @@ Eight exploding search keywords a week (Wednesdays), each explained: what it is,
 
 - Weekly auto-generation from exploding-search rankings, weighted to AI / finance / consumer-fashion interests
 - Archive of past issues, regenerate-current-issue button
+
+<img src="screenshots/trend-briefing.png" width="300">
